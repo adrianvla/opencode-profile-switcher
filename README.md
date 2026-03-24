@@ -1,4 +1,5 @@
-# Opencode profile switcher
+# Openswitch
+Opencode profile switcher
 
 ### Usage
 ```sh
@@ -21,6 +22,8 @@ Available profiles:
   vanilla  (/Users/admin/.config/opencode_vanilla)
 ```
 
-
-
+To make the command available everywhere on your system, run
+```sh
+npm link
+```
 No warranty, MIT license.
