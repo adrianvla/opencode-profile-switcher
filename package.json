@@ -1,0 +1,8 @@
+{
+  "name": "opencode-profile-switcher",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "openswitch": "./switcher.js"
+  }
+}
